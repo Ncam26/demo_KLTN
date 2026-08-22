@@ -457,6 +457,77 @@ nav .active {
   background: #fff1f3;
 }
 
+.court-status-badge {
+  position: absolute;
+  left: 11px;
+  top: 11px;
+  padding: 5px 8px;
+  border-radius: 7px;
+  color: #bd7815;
+  background: #fff2db;
+  font-size: 10px;
+  font-weight: 800;
+  z-index: 1;
+}
+
+.repair-note {
+  margin-top: 8px !important;
+  color: #bd7815 !important;
+}
+
+.card-bottom button:disabled,
+.summary button:disabled {
+  background: #dfe6e2;
+  color: #6d7a73;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.card-bottom button:disabled:hover,
+.summary button:disabled:hover,
+.search-box button:disabled:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.court-list button.unavailable {
+  opacity: .72;
+  background: #f7f8f7;
+}
+
+.court-list .repair-label {
+  color: #bd7815;
+}
+
+.maintenance-banner {
+  margin-top: 16px;
+  padding: 13px 14px;
+  display: flex;
+  gap: 10px;
+  border: 1px solid #f0d9a8;
+  border-radius: 12px;
+  background: #fff8ea;
+  color: #8a5a12;
+}
+
+.maintenance-banner b {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 13px;
+}
+
+.maintenance-banner p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.days button:disabled,
+.times button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
 .court-info {
   padding: 16px;
 }
@@ -1782,6 +1853,157 @@ nav .active {
   border-bottom: 0;
 }
 
+.court-admin-table article {
+  grid-template-columns: 70px 1fr 130px 110px auto;
+}
+
+.repair-meta {
+  color: #bd7815 !important;
+}
+
+.court-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.court-actions button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 8px;
+  border: 1px solid #cce5da;
+  border-radius: 7px;
+  color: var(--green);
+  background: #f5fdf9;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.court-actions .reopen {
+  color: #08755f;
+  background: #e8f8f1;
+}
+
+.repair-modal {
+  width: min(480px, 100%);
+  position: relative;
+  padding: 28px 26px 24px;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.repair-modal .close {
+  color: var(--green);
+  background: #e6f9f1;
+}
+
+.repair-modal h2 {
+  margin: 8px 0 6px;
+  font-size: 22px;
+  letter-spacing: -.04em;
+}
+
+.repair-intro {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.repair-modal form {
+  display: grid;
+  gap: 12px;
+}
+
+.repair-modal label {
+  display: grid;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.repair-modal input,
+.repair-modal select,
+.repair-modal textarea {
+  width: 100%;
+  padding: 10px 11px;
+  border: 1px solid #dbe6e0;
+  border-radius: 8px;
+  outline-color: var(--green);
+  font: inherit;
+}
+
+.repair-dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.repair-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.repair-actions .ghost {
+  border: 1px solid #d7e4de;
+  border-radius: 9px;
+  padding: 10px 14px;
+  background: #fff;
+  color: #516159;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.repair-actions button[type='submit'] {
+  border: 0;
+  border-radius: 9px;
+  padding: 10px 14px;
+  background: linear-gradient(135deg, #0ca883, #08755f);
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.filter-select {
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #cce5da;
+  border-radius: 9px;
+  background: #fff;
+  color: var(--green);
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.admin-hint {
+  margin: -8px 0 18px;
+  max-width: 720px;
+}
+
+.equipment-table article {
+  grid-template-columns: 1fr 120px auto;
+  min-height: 72px;
+}
+
+.equipment-table small {
+  margin-left: 6px;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.danger {
+  padding: 5px 8px;
+  border-radius: 6px;
+  color: #b42318;
+  background: #fee4e2;
+  font-size: 11px;
+  font-weight: 800;
+}
+
 .admin-table img {
   width: 65px;
   height: 52px;
@@ -1996,6 +2218,10 @@ nav .active {
     overflow-x: auto;
   }
   .admin-table article {
-    min-width: 620px;
+    min-width: 720px;
+  }
+
+  .repair-dates {
+    grid-template-columns: 1fr;
   }
 }
